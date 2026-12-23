@@ -1,0 +1,21 @@
+# 仅保留作品页、七张静帧和可运行的示例。
+*
+!/.gitignore
+!/README.md
+!/THIRD_PARTY.md
+!/docs/
+!/docs/production.md
+!/config/
+!/config/voyage.json
+!/scripts/
+!/scripts/motion.py
+!/scripts/lights.py
+!/scripts/study.py
+!/assets/
+!/assets/00-bund.webp
+!/assets/01-crossing.webp
+!/assets/02-wake.webp
+!/assets/03-twilight.webp
+!/assets/04-lights.webp
+!/assets/05-pudong.webp
+!/assets/06-afterglow.webp
